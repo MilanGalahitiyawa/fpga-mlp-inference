@@ -1,0 +1,14 @@
+layer1_weight_scale = 0.006900504697114229
+layer2_weight_scale = 0.0071218800731003284
+input_scale (raw pixel -> training range) = 0.00392156862745098
+
+Biases are already pre-scaled to match their accumulator's
+integer domain, so hardware just adds them directly:
+    hidden_preact_int = acc1 + b1_int          (b1.mem, int32)
+    output_preact_int = acc2 + b2_int          (b2.mem, int32)
+No rescaling needed between layers -- hidden layer activations
+are passed to layer 2 as raw integers (post-ReLU, post-bias).
+
+To recover a REAL value at the very end (not needed for argmax,
+since argmax is invariant to positive scaling):
+    real_output = output_preact_int * layer1_weight_scale * layer2_weight_scale * input_scale

@@ -1,0 +1,10 @@
+0.7
+2020.2
+May 22 2025
+00:13:55
+D:/Git/MLP/MLP/MLP.sim/sim_1/behav/xsim/glbl.v,1741209010,verilog,,,,glbl,,,,,,,,
+D:/Git/MLP/filesn/mac_unit.v,1789465298,verilog,,D:/Git/MLP/filesn/mlp_controller.v,,mac_unit,,,../../../../../../../AMD/2025.1/Vivado/data/rsb/busdef,,,,,
+D:/Git/MLP/filesn/mlp_controller.v,1789465298,verilog,,D:/Git/MLP/filesn/relu_requant.v,,mlp_controller,,,../../../../../../../AMD/2025.1/Vivado/data/rsb/busdef,,,,,
+D:/Git/MLP/filesn/relu_requant.v,1789465298,verilog,,D:/Git/MLP/filesn/weight_rom.v,,relu_requant,,,../../../../../../../AMD/2025.1/Vivado/data/rsb/busdef,,,,,
+D:/Git/MLP/filesn/tb_mlp_controller.v,1789488896,verilog,,,,tb_mlp_controller,,,../../../../../../../AMD/2025.1/Vivado/data/rsb/busdef,,,,,
+D:/Git/MLP/filesn/weight_rom.v,1789465298,verilog,,D:/Git/MLP/filesn/tb_mlp_controller.v,,weight_rom,,,../../../../../../../AMD/2025.1/Vivado/data/rsb/busdef,,,,,

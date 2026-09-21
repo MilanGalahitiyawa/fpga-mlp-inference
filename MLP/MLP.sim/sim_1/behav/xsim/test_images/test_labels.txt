@@ -1,0 +1,10 @@
+test_0: label=7
+test_1: label=2
+test_2: label=1
+test_3: label=0
+test_4: label=4
+test_5: label=1
+test_6: label=4
+test_7: label=9
+test_8: label=5
+test_9: label=9
